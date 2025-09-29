@@ -1,0 +1,58 @@
+.password-item {
+  background-color: #5763a5;
+  border: 1px solid #7683cb;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  width: 250px;
+  justify-content: space-between;
+}
+
+.initial {
+  background-color: #10b981;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.details {
+  flex-grow: 1;
+  color: #ffffff;
+}
+
+.website {
+  font-weight: bold;
+  margin: 0;
+}
+
+.username {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.password {
+  font-size: 14px;
+}
+
+.stars {
+  width: 80px;
+  margin-top: 5px;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-icon {
+  width: 20px;
+}
